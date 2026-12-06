@@ -74,6 +74,8 @@ button {
     border: 5px solid #45eebb;
     border-radius: 6px;
     cursor: pointer;
+    display: flex;
+    justify-content: flex-end;
 }
 
 .employees-gallery {
@@ -114,6 +116,7 @@ footer {
 
 footer p {
     margin: 0;
+    text-align: center;
 }
 
 .socialmedia {
