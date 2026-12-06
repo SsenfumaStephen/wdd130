@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us| Nile River Explorers</title>
+    <title>Contact Us | Nile River Explorers</title>
     <meta name="description" content="Contact Nile River Explorers in Kampala for quotes, bookings, or questions. Visit our office or send a message today.">
     <meta name="author" content="Ssenfuma Stephen">
     <link rel="stylesheet" href="styles/contact.css">
@@ -27,25 +27,25 @@
     </header>
 
     <main>
-        <h1 class="headings">Nile River Explorers</h1>
 
-        <div class="headings">
-            <p>Wilson Avenue</p>
-            <p>Jinja, Uganda</p>
-            <p>+256 772 422 373</p>
-            <p>nileriverexp@gmail.com</p>
+        <div clas="company-info">
+            <h1 class="headings">Nile River Explorers</h1>
+            <address>
+                <p>Wilson Avenue</p>
+                <p>Jinja, Uganda</p>
+                <p>+256 772 422 373</p>
+                <p>nileriverexp@gmail.com</p>
+            </address>
         </div>
 
-        <div>
+
+        <div class="gps-embed">
 
             <form action="#">
 
-                <button type="gps-location"></button>
-
-
                 <fieldset>
                     <div class="form-group">
-                        <label for="name">Name </label>
+                        <label for="name">Name</label>
                         <input type="text" id="name" name="name" placeholder="Placeholder" required>
                     </div>
 
@@ -57,30 +57,34 @@
                     <div class="form-group" radios-listed>
                         <p>Message Purpose</p>
 
-                        <label for="email">General Inquiry </label>
                         <input type="radio" id="general inquiry" name="question" value="general inquiry" checked>
+                        <label for="email">General Inquiry </label>
 
-                        <label for="email">Reservation Question </label>
                         <input type="radio" id="reservation" name="question" value="reservation" checked>
+                        <label for="email">Reservation Question </label>
 
-                        <label for="email">website Suggestion </label>
                         <input type="radio" id="website" name="question" value="website" checked>
+                        <label for="email">website Suggestion </label>
                     </div>
 
                     <div class="form-group">
                         <label for="message">Message</label>
-                        <textarea name="message" id="meassage" required></textarea>
+                        <textarea name="message" id="meassage" rows="5" col="30" placeholder="Type here" required></textarea>
                     </div>
 
-                    <div class="form-group" label-wide>
+                    <div class="form-group">
+                        <input type="checkbox" name="news" id="pet">
                         <label for="news"> ask me for monthly newsletter.</label>
-                        <input type="checkbox" name="news" id="pet" rows="5" col="6" placeholder="Type here"></input>
                     </div>
                 </fieldset>
+
                 <button type="submit"> Get in Touch</button>
 
-
             </form>
+        </div>
+
+        <div clas="left-gps">
+            <iframe src="" frameborder="0"></iframe>
         </div>
 
         <section class="employees">
@@ -109,7 +113,7 @@
 
     <footer>
         <p>&copy; 2026 Nile River Explorers | Ssenfuma Stephen</p>
-        <nav class="socialmedia" aria-label="Social Media" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <nav class="socialmedia" aria-label="Social Media">
             <a href="https://facebook.com">
                 <img src="images/facebook.webp" alt="Facebook ">
             </a>
