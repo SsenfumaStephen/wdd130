@@ -14,79 +14,68 @@
 <body>
     <header>
         <a>href="index.html" class="logo">
-            <img src="images/water-rafting-logo.webp" alt="Adenture Moments">
+            img src="images/water-rafting-logo.webp" alt="Water Rapids Prospective" width="150">
         </a>
 
-        <nav aria-label="Main Navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="trips.html">Trips</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
+        <nav arial-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a></li>
+            <a href="contact.html">Contact Us</a>
         </nav>
     </header>
-
     <main>
 
-        <div clas="company-info">
-            <h1 class="headings">Nile River Explorers</h1>
+        <section class="company-info">
+            <h1>Nile River Explorers</h1>
+            <p>Have a question about our rafting trips? Contact Nile River Explorers Rafting for information about reservations, safety, and river adventures.</p>
+        </section>fs
+
+        <div class="specifics">
             <address>
-                <p>Wilson Avenue</p>
-                <p>Jinja, Uganda</p>
-                <p>+256 772 422 373</p>
-                <p>nileriverexp@gmail.com</p>
+                Nile River Explorers <br>
+                Plot 30 Wilson Avenue <br>
+                Jinja Town, Uganda <br>
             </address>
+            <p><strong>Phone:</strong> <a href="tel:+256 772 422 373">+256 772 422 373</a></p>
+            <p><strong>Email:</strong> <a href="mailto:info@nileriverexplorer.example">nileriverexplorer.example</a></p>
         </div>
+        </section>
 
+        <section class="form-display">
+            <iframe title="Nile River Explorer Location" src="https://maps.app.goo.gl/c11Q2uPhtq3uggSq7" loading="lazy" allowfullscreen></ifram>
+                <div>
+                    <form action="#" class="contact-form-feed">
+                        <fieldset>
 
-        <div class="gps-embed">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Placeholder" required>
 
-            <form action="#">
+                            <label for="email">Email </label>
+                            <input type="email" id="mail" name="email" placeholder="Placeholder" required>
 
-                <fieldset>
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" placeholder="Placeholder" required>
-                    </div>
+                            <div>
+                                <p>Message Purpose</p>
+                                <input type="radio" id="general inquiry" name="question" value="general inquiry" checked>
+                                <label for="email">General Inquiry </label>
 
-                    <div class="form-group">
-                        <label for="email">Email </label>
-                        <input type="email" id="mail" name="email" placeholder="Placeholder" required>
-                    </div>
+                                <input type="radio" id="reservation" name="question" value="reservation" checked>
+                                <label for="email">Reservation Question </label>
 
-                    <div class="form-group" radios-listed>
-                        <p>Message Purpose</p>
+                                <input type="radio" id="website" name="question" value="website" checked>
+                                <label for="email">website Suggestion </label>
+                            </div>
+                            <label for="message">Message</label>
+                            <textarea name="message" id="meassage" rows="5" col="30" placeholder="Type here" required></textarea>
 
-                        <input type="radio" id="general inquiry" name="question" value="general inquiry" checked>
-                        <label for="email">General Inquiry </label>
+                            <input type="checkbox" name="news" id="pet">
+                            <label for="news"> ask me for monthly newsletter.</label>
+                        </fieldset>
+                        <button type="submit"> Get in Touch</button>
+                    </form>
+                </div>
+        </section>
 
-                        <input type="radio" id="reservation" name="question" value="reservation" checked>
-                        <label for="email">Reservation Question </label>
-
-                        <input type="radio" id="website" name="question" value="website" checked>
-                        <label for="email">website Suggestion </label>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea name="message" id="meassage" rows="5" col="30" placeholder="Type here" required></textarea>
-                    </div>
-
-                    <div class="form-group">
-                        <input type="checkbox" name="news" id="pet">
-                        <label for="news"> ask me for monthly newsletter.</label>
-                    </div>
-                </fieldset>
-
-                <button type="submit"> Get in Touch</button>
-
-            </form>
-        </div>
-
-        <div clas="left-gps">
-            <iframe src="" frameborder="0"></iframe>
-        </div>
 
         <section class="employees">
             <h2>We Are Here to Serve You</h2>
@@ -106,8 +95,6 @@
                     <img src="images/raft-three.jpeg" alt="raft-three pic">
                     <figcaption>Employee Profile </figcaption>
                 </figure>
-
-
             </div>
         </section>
     </main>

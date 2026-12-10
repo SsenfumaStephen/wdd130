@@ -11,74 +11,70 @@
 </head>
 
 <body>
-
-    <!--Hero Section-->
-    <header class="hero">
-        <div>
-            <div class="hero-content">
-                <h1>NILE RIVER EXPLORERS RAFTING</h1>
-                <p>An exhilarating world-class home of unforgettable memories on the waters in Uganda.</p>
-            </div>
-
-            <a href="index.html" class="logo">
-                <img src="images/water-rafting-logo.webp" alt="Water Rapids Logo" width="150">
-            </a>
-            <nav arial-label="Main Navigation">
-                <a href="index.html">Home</a>
-                <a href="about.html">About Us</a>
-                <a href="trips.html">Trips</a></li>
-                <a href="contact.html">Contact Us</a>
-            </nav>
+    <header>
+        <a href="index.html" class="logo">
+            img src="images/water-rafting-logo.webp" alt="Water Rapids Prospective" width="150">
+        </a>
+        <nav arial-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a></li>
+            <a href="contact.html">Contact Us</a>
+        </nav>
         </div>
     </header>
 
     <main>
-        <!--Intro & Services Cards Section-->
-
-        <section class="sercices-section">
-            <div clsass="section-header">
-                <h2>THE WORLD'S BEST WATER RAFTING PARTNER IN JINJA AND THE WORLD!</h2>
-                <p>
-                    We are the most experienced water rafting partner in East African region, and proud to be the ultimate #1 rated rafting experience in the entire Africa.</p>
+        <section class="home" aria-labelledby="home-title">
+            <img class="home-image" src="images/home-head-rafts" alt="rafters on the run">
+            <div class="home-info">
+                <p class="attention">Make memories. Write them on the waters.</p>
+                <h1>Sip and dive off the raft. </h1>
+                <p>An exhilarating world-class home of unforgettable memories on the waters in Uganda.</p>
+                <a class="button-link" href="trips.html">Discover the Nile river Explorer</a>
             </div>
+        </section>
 
-            <div class="cards--grid">
-                <!--Card 1-->
-                <article class="card">
-                    <img src="images/family-rafts.webp" alt="Smiles at Nile">
-                    <div class="card-body">
-                        <h2>Family water Rafting</h2>
-                        <p>Spare moments with your family to capture memories in life amidst the rapids.</p>
-                        <a href="#" class="explore-llink">&rarr; Discover</a>
-                    </div>
-                </article>
+        <section class="home-face" aria-labelledby="home-title">
+            <h2 id="home-title">Raft as you dreamt. Catch the Nile's moments.</h2>
+            <p>We are the most experienced water rafting partner in East African region, and proud to be the ultimate #1 rated rafting experience in the entire Africa.</p>
+        </section>
 
-                <!--Card 2-->
-                <article class="card">
-                    <img src="images/nile-white-waters.webp" alt="Family Vibes at  Nile">
-                    <div class="card-body">
-                        <h3>Experience the white waters </h3>
-                        <p>Here we go with the most fun you'll have at Nile River rapids.</p>
-                        <a href="#" class="explore-llink">&rarr; Discover</a>
-                    </div>
-                </article>
+        <section class="home-offerings" aria-label="why always us">
+            <article class="offering-card">
+                <img src="images/family-rafts.webp" alt="Smiles at Nile">
+                <div class="offering-copy">>
+                    <p class="attention">Come and try us</p>
+                    <h2>Family water Rafting</h2>
+                    <p>Spare moments with your family to capture memories in life amidst the rapids.</p>
+                </div>
+            </article>
 
-                <!--Card 3-->
-                <article class="card">
-                    <img src="images/rafrting-tournament.webp" alt="Family Vibes at  Nile">
-                    <div class="card-body">
-                        <h2>Amazing world-class competitions</h2>
-                        <p>Come, connect,compete and have fun with other rafter across the global village..</p>
-                    </div>
-                    <a href="#" class="explore-llink">&rarr; Discover</a>
-            </div>
+            <!--Card 2-->
+            <article class="offering-card">
+                <img src="images/nile-white-waters.webp" alt="Family Vibes at  Nile">
+                <div class="offering-copy">
+                    <p class="attention">Local knowledge. Real care.</p>
+                    <h2>Experience the white waters </h2>
+                    <p>Here we go with the most fun you'll have at Nile River rapids.</p>
+                </div>
+            </article>
+
+            <!--Card 3-->
+            <article class="offering-card">
+                <img src="images/rafrting-tournament.webp" alt="Family Vibes at  Nile">
+                <div class="offering-copy">
+                    <p class="attention">Realities no fantasizing.</p>
+                    <h2>Amazing world-class competitions</h2>
+                    <p>Come, connect,compete and have fun with other rafter across the global village..</p>
+                </div>
             </article>
         </section>
 
         <section class="home-newsletter" aria-label="newsletter-title">
             <div>
-                <p class="form-feed">The Nile River Call up.</p>
-                <h4 id="newslettter-title"> Get considered today.</h4>
+                <p class="attention">The Nile River Call up.</p>
+                <h2 id="newslettter-title"> Get considered today.</h2>
                 <p>Sign up for occasional trip updates, seasonal river news, let's not die with dreams!</p>
             </div>
 
@@ -86,19 +82,13 @@
                 <label for="newsletter-name">Name</label>
                 <input type="text" id="newsletter-name" name="name" required>
 
-                <label for="newsletter-name">Email</label>
-                <input type="email" id="newsletter-name" name="email" placeholder="ssenfumastephen11@gmail.com" required>
+                <label for="newsletter-email">Email</label>
+                <input type="email" id="newsletter-email" name="email" placeholder="ssenfumastephen11@gmail.com" required>
                 <button type="submit"> Sign Up</button>
                 <small> Agree to receive the occasions update from Nile River Explores, when you sign up.</small>
-                <small>By signing up, you agree to receive occasional email updates from Splash.</small>
-
             </form>
-
         </section>
-
-
     </main>
-
     <footer>
         <p>&copy; 2026 Nile River Explorers Rafting | Ssenfuma Stephen</p>
         <nav class="socialmedia" aria-label="Social Media">
