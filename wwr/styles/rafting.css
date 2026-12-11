@@ -30,8 +30,8 @@ header,
 main,
 footer {
 
-    width: 840(1005 - 32px, 1000px);
-    color: var(--page-color);
+    width: min(100% - 32px, 1000px);
+    margin: 0 auto;
 
 }
 
@@ -73,7 +73,7 @@ header nav a {
 
 header nav a:hover,
 header nav a:focus-visible,
-header nav a [aria-current="page"] {
+header nav a[aria-current="page"] {
     color: var(--white-color);
     background-color: var(--primary-color);
 }
@@ -161,7 +161,7 @@ section {
 /* about page history*/
 .history {
     display: grid;
-    grid-template-columns: ifr 180 1fr;
+    grid-template-columns: 1fr 180px 1fr;
     align-items: center;
     gap: 20px;
 }
@@ -210,7 +210,7 @@ section {
     margin-bottom: 16px;
 }
 
-.specific {
+.specifics {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 24px;
@@ -222,11 +222,11 @@ section {
     font-style: normal;
 }
 
-.specific p {
+.specifics p {
     margin-bottom: 8px;
 }
 
-.specific a {
+.specifics a {
     color: var(--primary-color);
 }
 
@@ -239,7 +239,7 @@ section {
 
 }
 
-.map frame {
+.map iframe {
     min-height: 250px;
 
 }
@@ -255,7 +255,9 @@ section {
     font-weight: bold;
 }
 
-.contact-form-feed input[type="text"] .contact-form-feed input[type="email"] .contact-form-feed textarea {
+.contact-form-feed input[type="text"],
+.contact-form-feed input[type="email"],
+.contact-form-feed textarea {
     width: 100%;
     padding: 10px;
     color: var(--text-color);
@@ -288,7 +290,7 @@ section {
 
 .contact-form-feed button:hover,
 .contact-form-feed button:focus-visible {
-    background-color: var(--da);
+    background-color: var(--dark-purple);
 }
 
 /* Shared footer */
@@ -311,7 +313,7 @@ footer p {
     gap: 12px;
 }
 
-.social media a {
+.socialmedia a {
     display: block;
 }
 
@@ -403,9 +405,10 @@ footer p {
 }
 
 .home::after {
+    content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(87deg rgb(22 16 38 /75%), rgb(22 16 38 / 20%)85%);
+    background: linear-gradient(87deg, rgb(22 16 38 /75%), rgb(22 16 38 / 20%)85%);
 
 }
 
@@ -415,27 +418,27 @@ footer p {
     z-index: 1;
     transform: translateY(-50%);
     color: var(--white-color);
-    width: min(560px, calc(100% -));
+    width: min(560px, calc(100% - 40px));
     left: clamp(20px, 7vw, 72px);
 
 }
 
 .home-info h1 {
     margin: 4px 0 12px;
-    line-height: 1.o4;
+    line-height: 1.04;
     text-align: left;
     color: var(--white-color);
     font-size: clamp(2.2rem, 6vw, 4rem);
 }
 
-.home-info > p:not(attention) {
+.home-info > p:not(.attention) {
     max-width: 487px;
-    font-size: 1, 3rem;
+    font-size: 1.3rem;
     margin-bottom: 17px;
 }
 
 .attention {
-    font-size: 0, 74rem;
+    font-size: 0.74rem;
     letter-spacing: 0.12em;
     font-weight: 700;
     text-transform: uppercase;
